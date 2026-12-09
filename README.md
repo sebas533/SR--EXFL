@@ -1,7 +1,7 @@
 #  Laboratorio: HSRP Hijacking y Mitigación
 
 > **Estudiante:** dj &nbsp;|&nbsp; **Matrícula:** 2168
-> **Materia:** Hacking Ético 1 — Prof. Diógenes Jiménez
+> **Materia:** SR — Prof. Jonathan Rondon
 > **Entorno:** GNS3 + VMware Workstation (red aislada, sin salida a internet)
 > **Repositorio:** [github.com/sebas533/lab-hsrp-hijacking-2168](https://github.com/sebas533/lab-hsrp-hijacking-2168)
 
@@ -300,4 +300,4 @@ Todo el ataque se realizó **exclusivamente dentro de un laboratorio aislado** (
 
 ---
 
-<p align="center"><i>Laboratorio HSRP Hijacking — Hacking Ético 1 — Matrícula 2168</i></p>
+<p align="center"><i>Laboratorio HSRP Hijacking — SR — Matrícula 2168</i></p>
